@@ -4,8 +4,10 @@ module top #(parameter VGA_BITS = 4) (
   output reg [9:0] LEDR,
   output [6:0] HEX5, HEX4, HEX3, HEX2, HEX1, HEX0,
   output [VGA_BITS-1:0] VGA_R, VGA_G, VGA_B,
-  output VGA_HS, VGA_VS,
-  output reg VGA_CLK);
+  output VGA_HS, VGA_VS);
+
+  // clock de pixel (25MHz); interno: a DE0-CV nao tem pino VGA_CLK
+  reg VGA_CLK = 0;
 
   wire VGA_DA; // In display area
   
