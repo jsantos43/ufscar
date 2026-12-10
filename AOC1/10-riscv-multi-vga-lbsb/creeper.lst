@@ -7,33 +7,34 @@ Disassembly of section .text:
 00000000 <_start>:
    0:	20000513          	li	a0,512
    4:	32c00593          	li	a1,812
-   8:	001102b7          	lui	t0,0x110
+   8:	303032b7          	lui	t0,0x30303
+   c:	03028293          	addi	t0,t0,48 # 30303030 <frame_end+0x30302d04>
 
-0000000c <fill>:
-   c:	00552023          	sw	t0,0(a0)
-  10:	00450513          	addi	a0,a0,4
-  14:	feb51ce3          	bne	a0,a1,c <fill>
-  18:	32c00513          	li	a0,812
-  1c:	25700593          	li	a1,599
-  20:	00600393          	li	t2,6
+00000010 <fill>:
+  10:	00552023          	sw	t0,0(a0)
+  14:	00450513          	addi	a0,a0,4
+  18:	feb51ce3          	bne	a0,a1,10 <fill>
+  1c:	32c00513          	li	a0,812
+  20:	25700593          	li	a1,599
+  24:	00600393          	li	t2,6
 
-00000024 <row>:
-  24:	00000313          	li	t1,0
+00000028 <row>:
+  28:	00000313          	li	t1,0
 
-00000028 <col>:
-  28:	00054283          	lbu	t0,0(a0)
-  2c:	00658e33          	add	t3,a1,t1
-  30:	005e0023          	sb	t0,0(t3)
-  34:	00150513          	addi	a0,a0,1
-  38:	00130313          	addi	t1,t1,1
-  3c:	00600e93          	li	t4,6
-  40:	ffd314e3          	bne	t1,t4,28 <col>
-  44:	01458593          	addi	a1,a1,20
-  48:	fff38393          	addi	t2,t2,-1
-  4c:	fc039ce3          	bnez	t2,24 <row>
+0000002c <col>:
+  2c:	00054283          	lbu	t0,0(a0)
+  30:	00658e33          	add	t3,a1,t1
+  34:	005e0023          	sb	t0,0(t3)
+  38:	00150513          	addi	a0,a0,1
+  3c:	00130313          	addi	t1,t1,1
+  40:	00600e93          	li	t4,6
+  44:	ffd314e3          	bne	t1,t4,2c <col>
+  48:	01458593          	addi	a1,a1,20
+  4c:	fff38393          	addi	t2,t2,-1
+  50:	fc039ce3          	bnez	t2,28 <row>
 
-00000050 <end>:
-  50:	0000006f          	j	50 <end>
+00000054 <end>:
+  54:	0000006f          	j	54 <end>
 
 Disassembly of section .data:
 
