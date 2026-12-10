@@ -14,8 +14,13 @@ module top #(parameter VGA_BITS = 4) (
   wire [31:0] pc, instr;
   wire [31:0] writedata, addr, readdata;
   wire [31:0] vaddr, vdata;
-  wire [ 7:0] vbyte = vaddr[1] ? (vaddr[0] ? vdata[31:24] : vdata[23:16])
-                               : (vaddr[0] ? vdata[15: 8] : vdata[ 7: 0]);
+  // vdata chega 1 ciclo depois de vaddr (leitura sincrona no clk da memoria),
+  // entao a escolha do byte tambem e atrasada 1 ciclo (mesmo clk) para casar
+  reg  [ 1:0] vsel;
+  always @(posedge clk)
+    vsel <= vaddr[1:0];
+  wire [ 7:0] vbyte = vsel[1] ? (vsel[0] ? vdata[31:24] : vdata[23:16])
+                              : (vsel[0] ? vdata[15: 8] : vdata[ 7: 0]);
   integer counter = 0; 
   
   always @(posedge CLOCK_50)

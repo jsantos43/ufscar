@@ -1,6 +1,6 @@
 # RISC-V multiciclo com vídeo VGA
 
-O objetivo desta prática é adicionar instruções de manipulação de bytes ao processor RISC-V multiciclo. Estamos usando um [gerador de vídeo no padrão VGA](vga.sv) que calcula um endereço de memória e busca dados em um *frame buffer* para apresentar na tela. O `Makefile` desta pasta processa o arquivo [`riscv.asm`](riscv.asm), gera o arquivo `.hex` para  a memória e faz a simulação, enquanto [o da pasta superior](../Makefile) pode ser usado para programar a placa. 
+O objetivo desta prática é adicionar instruções de manipulação de bytes ao processor RISC-V multiciclo. Estamos usando um [gerador de vídeo no padrão VGA](vga.sv) que calcula um endereço de memória e busca dados em um *frame buffer* para apresentar na tela. O `Makefile` desta pasta processa o arquivo [`riscv.asm`](riscv.asm), gera o arquivo `.hex` para  a memória (use `make PROG=creeper` para o [`creeper.asm`](creeper.asm)), enquanto [o da pasta superior](../Makefile) pode ser usado para programar a placa. 
 
 O comando `make && make -f ../Makefile clean program` faz, portanto, as duas coisas.  
 

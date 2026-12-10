@@ -10,8 +10,9 @@ module mem (
   logic [3:0][7:0] RAM [0:255];
 
   // initialize memory with instructions and data
+  // (o .hex precisa estar na pasta do projeto do Quartus)
   initial
-    $readmemh("riscv.hex", RAM);
+    $readmemh("creeper.hex", RAM);
 
   // regular port (read/write, synchronous, byte-enable write mask)
   always_ff @(posedge clk)
