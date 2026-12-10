@@ -42,24 +42,24 @@ Disassembly of section .data:
 	...
 
 0000032c <frame_end>:
- 32c:	0000                	.insn	2, 0x0000
+ 32c:	1111                	.insn	2, 0x1111
  32e:	3030                	.insn	2, 0x3030
- 330:	0000                	.insn	2, 0x0000
- 332:	0000                	.insn	2, 0x0000
+ 330:	1111                	.insn	2, 0x1111
+ 332:	1111                	.insn	2, 0x1111
  334:	3030                	.insn	2, 0x3030
- 336:	0000                	.insn	2, 0x0000
+ 336:	1111                	.insn	2, 0x1111
  338:	3030                	.insn	2, 0x3030
- 33a:	0000                	.insn	2, 0x0000
+ 33a:	1111                	.insn	2, 0x1111
  33c:	3030                	.insn	2, 0x3030
- 33e:	0030                	.insn	2, 0x0030
- 340:	0000                	.insn	2, 0x0000
- 342:	3000                	.insn	2, 0x3000
- 344:	0030                	.insn	2, 0x0030
- 346:	0000                	.insn	2, 0x0000
- 348:	3000                	.insn	2, 0x3000
- 34a:	0030                	.insn	2, 0x0030
+ 33e:	1130                	.insn	2, 0x1130
+ 340:	1111                	.insn	2, 0x1111
+ 342:	3011                	.insn	2, 0x3011
+ 344:	1130                	.insn	2, 0x1130
+ 346:	1111                	.insn	2, 0x1111
+ 348:	3011                	.insn	2, 0x3011
+ 34a:	1130                	.insn	2, 0x1130
  34c:	3030                	.insn	2, 0x3030
- 34e:	3000                	.insn	2, 0x3000
+ 34e:	3011                	.insn	2, 0x3011
 
 Disassembly of section .riscv.attributes:
 
