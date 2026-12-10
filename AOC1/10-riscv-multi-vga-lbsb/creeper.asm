@@ -16,7 +16,7 @@ _start:
 	# --- fundo verde ---
 	la   a0, frame_buffer
 	la   a1, frame_end
-	li   t0, 0x19191919	# verde 00_01_10_01 nos 4 bytes
+	li   t0, 0x30	# verde 00_01_10_01 nos 4 bytes
 fill:
 	sw   t0, 0(a0)
 	addi a0, a0, 4
