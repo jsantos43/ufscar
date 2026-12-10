@@ -43,7 +43,7 @@ end:
 	j end
 
 .data	# 0x00000200
-.equ G, 0x19		# verde (R=01 G=10 B=01)
+.equ G, 0x30		# verde (R=01 G=10 B=01)
 .equ K, 0x00		# preto
 frame_buffer:
 	.space WIDTH*HEIGHT
