@@ -1,0 +1,8 @@
+# Arquivos gerados (simulacao, montagem e sintese)
+build/
+a.out
+*.vcd
+*.elf
+*.o
+*.lst
+regs.out
